@@ -580,6 +580,12 @@ export const products: Product[] = [
 
   slug: 'data-agent',
 
+  demoLink: {
+    label: '在线体验',
+    url: 'http://10.125.11.10:9095/chatbi-ui/#/dashboard/welcome',
+    enabled: true,
+  },
+
   name: '专家级数据智能体',
 
   shortName: '数据智能体',
@@ -745,6 +751,12 @@ export const products: Product[] = [
   id: 'self-service-bi',
 
   slug: 'self-service-bi',
+
+  demoLink: {
+    label: '在线体验',
+    url: 'http://10.125.11.43:8184/login',
+    enabled: true,
+  },
 
   name: '自助数据分析平台',
 

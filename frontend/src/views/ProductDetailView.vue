@@ -496,6 +496,10 @@
                 实际产品能力由各独立产品环境承载。
               </p>
 
+              <p v-if="product.demoLink?.enabled && product.demoLink.url">
+                在线体验需连接联通内网或具备相应零信任访问权限。
+              </p>
+
             </div>
 
 
@@ -705,6 +709,7 @@ function handleExperience() {
     window.open(
       demoLink.url,
       '_blank',
+      'noopener,noreferrer',
     )
 
     return
@@ -736,6 +741,7 @@ function handleTrial() {
     window.open(
       trialLink.url,
       '_blank',
+      'noopener,noreferrer',
     )
 
     return
